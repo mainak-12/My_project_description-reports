@@ -167,42 +167,7 @@ The simulation study evaluates reference tracking, current consensus, disturbanc
 ### > Cooperative Control for Mitigation of Voltage Fluctuations in Power Distribution Systems
 
 
-Development of a **cooperative reactive-power control strategy for mitigating voltage fluctuations in electrical power distribution systems with renewable distributed generation**.
 
-
-Key Areas:
-
-* Cooperative reactive-power control
-* Voltage fluctuation mitigation
-* Renewable distributed generation
-* Solar PV integration
-* Inverter-based distributed generators
-* Volt-Var control
-* Reactive-power optimization
-* Multi-agent cooperative control
-* Distributed communication and consensus
-* Phase-level voltage regulation
-* Capacitor-bank coordination
-* IEEE 13-bus distribution-system modeling
-* MATLAB/Simulink-based simulation and analysis
-* Multi-objective optimization
-* Reactive-power utilization and equipment aging
-
-
-The main objective is to mitigate voltage fluctuations caused by intermittent renewable generation by coordinating the reactive-power contribution of distributed generators and capacitor banks.
-
-The proposed strategy considers two simultaneous objectives:
-
-1. **Minimization of voltage deviation**
-2. **Minimization of reactive-power utilization**
-
-Weighting factors are used to adjust the relative importance of these objectives.
-
-
-📑 **[View Project Report](https://drive.google.com/file/d/13_h0TqzFc3u7Gqt_HDqxZVbGff6ZvI7m/view?usp=sharing)**
-
-
----
 
 ### > Optimal Economic Scheduling of Four Electrical Generators Using CasADi and IPOPT
 
@@ -248,42 +213,7 @@ The optimization simultaneously ensures:
 ---
 ---
 
-### > MPPT Based Charging Circuit of Electric Vehicle
-  
-**Renewable Energy & Electric Vehicle Charging Project(Btech project)**
 
-Development and simulation of a **Maximum Power Point Tracking (MPPT) based charging circuit for an electric vehicle**, integrating a photovoltaic (PV) array, MPPT controller, DC-DC boost converter, and battery charging system.
-
-The project focuses on extracting maximum available power from a solar PV array and efficiently transferring the generated power to an EV battery under varying solar irradiation conditions. The system uses MPPT control to continuously track the maximum power operating point of the PV array and regulate the charging process.
-
-### 🎯 Main Objective
-
-The main objective is to develop an **MPPT-based solar charging system for electric vehicles** that can:
-
-* Extract maximum available power from the solar PV array
-* Track the maximum power point under changing irradiation conditions
-* Control the DC-DC boost converter
-* Regulate the voltage and current supplied to the battery
-* Improve the utilization of available solar energy
-* Provide an efficient renewable-energy-based EV charging solution
-
-
-
-
-
-
-
-
-
-### 🛠️ Tools & Technologies
-
-**MATLAB • Simulink • MPPT • Perturbation & Observation • Incremental Conductance • Boost Converter • PWM • IGBT • Solar PV • Battery Modelling • Electric Vehicle Charging • Renewable Energy**
-
-
-📑 **[View Project Report](https://drive.google.com/file/d/1pq4DNa09etcLam0QQXCpu7efQ3yqaW3E/view?usp=sharing)**
-
----
----
 ## 🌐 Connect With Me
 
 <p align="left">
