@@ -164,7 +164,7 @@ The simulation study evaluates reference tracking, current consensus, disturbanc
 
 ---
 
-### > Cooperative Control for Mitigation of Voltage Fluctuations in Power Distribution Systems
+
 
 
 
